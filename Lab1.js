@@ -6,6 +6,14 @@ bt.addEventListener("click", function() {
     title.innerText = "Altered text";
     title.style.color = "blue";
 });
+//lab4
+let name=document.getElementById("");
+let butt=document.getElementById("button log");
+
+
+//lab5
+
+
 //mini projecto final
 let nameinput=document.getElementById("nome");
 let idadeinput=document.getElementById("idade");
