@@ -30,3 +30,4 @@ let discountValue=parseFloat(dicontount.value);
 let finalPrice=priceValue-(priceValue*discountValue/100);
 console.log("O preço final com desconto é: " + finalPrice);
 });
+//Done

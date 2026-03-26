@@ -63,3 +63,17 @@ for(let i=0;i<filmes.length;i++){
 //Salvar tarefas 
 //Recuperar no load 
 //Atualizar sempre que modificar
+
+
+
+
+//DevX Lab Final — Mini Task Manager
+//Requisitos:
+//-Pesquisa com debounce 
+//-Persistência 
+//-Contador automático
+//-Adicionar 
+//-Remover 
+//-Concluir 
+//-Filtro
+// 

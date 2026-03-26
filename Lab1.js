@@ -7,9 +7,16 @@ bt.addEventListener("click", function() {
     title.style.color = "blue";
 });
 //lab4
-let name=document.getElementById("");
-let butt=document.getElementById("button log");
-
+let user=document.getElementById("email");
+let pass=document.getElementById("pass");
+let butt=document.getElementById("entrar");
+butt.addEventListener("click",function(){
+    if(user=="adim123" && pass==1234){
+        console.log("Login Feito");
+    }else{
+        console.log("Credenciais invalidas");
+    }
+});
 
 //lab5
 

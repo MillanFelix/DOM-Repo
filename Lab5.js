@@ -1,10 +1,8 @@
-let b=document.getElementById("button");
+const btn=document.querySelector("btn");
 
-b.addEventListener("click",function(){
-    let par=document.createElement("p");
+btn.addEventListener("click",function(){
+  alert("Voce clicou no botao");
+});
 
-    par.textContent="Millan";
 
-    document.body.appendChild(par);
-}); 
 //
